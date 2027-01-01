@@ -9,7 +9,13 @@ open decisions. Record confirmed choices in the relevant issue.
 
 Keep desktop screenshots and frame captures distinct. For frame capture
 check paused and playing video, subtitles, a cleared cropbox and file changes.
+Match PureMPV’s live cropbox styling and selection behavior inside mpv.
+Check the outline and pointer interaction as well as the final pixels.
 Preserve existing player bindings, timestamps and crop settings.
+
+Coordinate the [desktop region selector](https://github.com/4ndrs/purescrot/issues/9)
+across PureScrot and PureScrast. Compare the outline, selected pixels,
+confirmation and cancellation using the same desktop grid.
 
 ## Agent skills
 
